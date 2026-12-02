@@ -1,16 +1,21 @@
-# React + Vite
+﻿# Gamehub - A Game Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live URL:** [Add Your Deployed Live Link Here]
 
-Currently, two official plugins are available:
+## Purpose
+Gamehub is an engaging, urban-themed online indie game library built for discovering, exploring, and supporting independent game developers.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+- **Responsive Urban UI:** Tailored for mobile, tablet, and desktop screens with smooth Motion animations.
+- **Dynamic Banner & Top Rated Games:** Interactive slider and popular games sorted by ratings.
+- **Protected Game Details:** Full details, ratings, developer info, and download links accessible to authenticated users.
+- **Firebase Authentication:** Email/Password login & registration, Google Sign-In, Logout, Password Reset (redirects to Gmail), and Profile Update (`/my-profile` & `/update-profile`).
+- **Category Filtering & Newsletter:** Explore all games by genre and subscribe to weekly game updates.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## NPM Packages Used
+- `react-router-dom`
+- `firebase`
+- `motion`
+- `react-hot-toast`
+- `react-icons`
+- `tailwindcss`
